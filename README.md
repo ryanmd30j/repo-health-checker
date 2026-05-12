@@ -172,7 +172,7 @@ Things I might add depending on how the tool gets used:
 
 ## Author
 
-Built by **Ryan D'Souza** — MSc Computer Science (Manchester Metropolitan University), focused on DevOps and security engineering.
+Built by **Ryan D'Souza**  MSc Computer Science (Manchester Metropolitan University), focused on DevOps and security engineering.
 
 - 🌐 [Portfolio](https://portfolio-rust-eta-35.vercel.app)
 - 💼 [LinkedIn](https://www.linkedin.com/in/ryan-d-souza-59206a254/)
