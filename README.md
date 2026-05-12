@@ -4,7 +4,7 @@
 [![Python 3.11+](https://img.shields.io/badge/python-3.11+-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 
-A Python CLI tool that scans any public GitHub repository and produces a health report — checking documentation, testing, CI/CD, recent activity, and overall project hygiene.
+A Python CLI tool that scans any public GitHub repository and produces a health report checking documentation, testing, CI/CD, recent activity, and overall project hygiene.
 
 Built as a DevOps utility: small enough to read in 30 minutes, real enough to drop into a CI/CD pipeline as a quality gate.
 
